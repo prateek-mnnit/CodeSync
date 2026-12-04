@@ -1,0 +1,36 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start:api": "node src/index.js",
+    "start:yjs": "node src/yjs-server.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@harshror77/rate-limiter-sdk": "^1.0.3",
+    "@hocuspocus/provider": "^4.3.0",
+    "@hocuspocus/server": "^3.4.4",
+    "axios": "^1.13.3",
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "fs": "^0.0.1-security",
+    "http": "^0.0.1-security",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.21.0",
+    "node-fetch": "^3.3.2",
+    "socket.io": "^4.8.3",
+    "yjs": "^13.6.31"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
